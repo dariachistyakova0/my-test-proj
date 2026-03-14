@@ -6,16 +6,16 @@
   "author": "",
   "main": "temp.js",
   "scripts": {
-    "transpile" : "npx tsc script.ts && node script",
+    "transpile": "npx tsc script.ts && node script",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "npx ts-node script.ts"
+    "start": "npx tsx script.ts"
   },
   "type": "module",
   "dependencies": {
     "chalk": "^5.6.2"
   },
   "devDependencies": {
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }
 }
- 
