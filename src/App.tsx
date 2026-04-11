@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-    <Timer/>
+    <Timer seconds={100}/>
       </>
   )  
 }
