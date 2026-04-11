@@ -9,6 +9,9 @@ import { Equation } from './components/Equation'
 import { Sum } from './components/Sum'
 import { Formula } from './components/Formula'
 import { Logarithm } from './components/Logarithm'
+import { UserProfile } from './components/UserProfile'
+import { StepCounter } from './components/StepCounter'
+import { TodoList } from './components/TodoList'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -35,6 +38,13 @@ function App() {
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
+      <TodoList/>
+      <UserProfile
+      firstname={'Даша'} 
+      lastname={'Чистякова'}
+      birhyear={2006}
+      email='{oooo@.com}'/>
+      <StepCounter/>
       <Energy />
       <Pythagoras/>
       <Cylinder/>
